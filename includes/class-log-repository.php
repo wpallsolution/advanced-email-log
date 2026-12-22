@@ -347,11 +347,11 @@ class Log_Repository {
 					$end       = gmdate( 'Y-m-d 23:59:59', $yesterday );
 					break;
 				case 'last_7_days':
-					$start = gmdate( 'Y-m-d 00:00:00', strtotime( '-7 days', $now ) );
+					$start = gmdate( 'Y-m-d 00:00:00', strtotime( '-6 days', $now ) );
 					$end   = gmdate( 'Y-m-d 23:59:59', $now );
 					break;
 				case 'last_30_days':
-					$start = gmdate( 'Y-m-d 00:00:00', strtotime( '-30 days', $now ) );
+					$start = gmdate( 'Y-m-d 00:00:00', strtotime( '-29 days', $now ) );
 					$end   = gmdate( 'Y-m-d 23:59:59', $now );
 					break;
 				case 'this_month':
